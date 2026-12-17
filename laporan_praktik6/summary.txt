@@ -1,0 +1,29 @@
+Laporan Analisis Data Penjualan
+========================================
+Sumber data            : data_penjualan.csv
+Baris awal             : 185
+Baris duplikat dibuang : 5
+Baris tidak lengkap dibuang: 6
+Baris bersih dianalisis: 174
+Rentang tanggal        : 01-01-2026 sampai 28-06-2026
+
+Statistik deskriptif:
+  Jumlah            : rata-rata 11,07, median 11,00, min 1,00, max 20,00
+  Harga_Satuan      : rata-rata 1.528.028,74, median 356.000,00, min 43.000,00, max 8.925.000,00
+  Total_Pendapatan  : rata-rata 18.605.632,18, median 3.180.000,00, min 90.000,00, max 169.575.000,00
+
+Korelasi dengan Total_Pendapatan:
+  Jumlah         : 0.28
+  Harga_Satuan   : 0.92
+
+Agregasi per kategori:
+  Elektronik      : 48 transaksi, total Rp2.877.559.000, rata-rata Rp59.949.146 per transaksi
+  Pakaian         : 47 transaksi, total Rp178.256.000, rata-rata Rp3.792.681 per transaksi
+  Rumah Tangga    : 33 transaksi, total Rp141.095.000, rata-rata Rp4.275.606 per transaksi
+  Makanan         : 46 transaksi, total Rp40.470.000, rata-rata Rp879.783 per transaksi
+
+Total pendapatan keseluruhan: Rp3.237.380.000
+Kategori pendapatan tertinggi: Elektronik (Rp2.877.559.000)
+
+File visual yang dihasilkan:
+  heatmap_korelasi.png, pairplot.png, bar_agregasi_kategori.png
