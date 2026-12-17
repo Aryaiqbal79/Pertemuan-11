@@ -1,0 +1,186 @@
+Tanggal,Kategori,Produk,Jumlah,Harga_Satuan,Total_Pendapatan
+2026-01-01,Pakaian,Celana Jeans,14.0,343000.0,4802000.0
+2026-01-02,Elektronik,Laptop,12.0,8526000.0,102312000.0
+2026-01-02,Pakaian,Sepatu Sneakers,12.0,659000.0,7908000.0
+2026-01-05,Elektronik,Headphone,18.0,453000.0,8154000.0
+2026-01-05,Pakaian,Celana Jeans,19.0,339000.0,6441000.0
+2026-01-06,Rumah Tangga,Set Panci,2.0,,
+2026-01-07,Pakaian,Celana Jeans,9.0,350000.0,3150000.0
+2026-01-07,Elektronik,Smartphone,20.0,3050000.0,61000000.0
+2026-01-08,Makanan,Madu Murni,8.0,95000.0,760000.0
+2026-01-10,Elektronik,Laptop,19.0,8181000.0,155439000.0
+2026-01-11,Rumah Tangga,Set Panci,7.0,484000.0,3388000.0
+2026-01-13,Makanan,Cokelat Batangan,19.0,44000.0,836000.0
+2026-01-14,Elektronik,Smartphone,4.0,3309000.0,13236000.0
+2026-01-15,Pakaian,Celana Jeans,8.0,360000.0,2880000.0
+2026-01-15,Pakaian,Kemeja,15.0,214000.0,3210000.0
+2026-01-16,Rumah Tangga,Set Panci,12.0,473000.0,5676000.0
+2026-01-17,Pakaian,Kemeja,14.0,209000.0,2926000.0
+2026-01-17,Elektronik,Laptop,8.0,8226000.0,65808000.0
+2026-01-17,Elektronik,Laptop,19.0,8925000.0,169575000.0
+2026-01-18,Pakaian,Kemeja,20.0,229000.0,4580000.0
+2026-01-18,Elektronik,Smartphone,9.0,3295000.0,29655000.0
+2026-01-19,Makanan,Kopi Bubuk 1 kg,10.0,115000.0,1150000.0
+2026-01-22,Makanan,Cokelat Batangan,11.0,45000.0,495000.0
+2026-01-22,,Kemeja,2.0,212000.0,424000.0
+2026-01-25,Rumah Tangga,Lampu Meja,6.0,177000.0,1062000.0
+2026-01-26,Elektronik,Smartphone,3.0,3146000.0,9438000.0
+2026-01-26,Pakaian,Celana Jeans,17.0,354000.0,6018000.0
+2026-01-27,Makanan,Cokelat Batangan,10.0,43000.0,430000.0
+2026-01-27,Rumah Tangga,Blender,4.0,552000.0,2208000.0
+2026-01-28,Makanan,Kopi Bubuk 1 kg,18.0,114000.0,2052000.0
+2026-01-29,Elektronik,Smartphone,16.0,3157000.0,50512000.0
+2026-01-29,Makanan,Cokelat Batangan,11.0,46000.0,506000.0
+2026-01-29,Pakaian,Kemeja,5.0,221000.0,1105000.0
+2026-02-01,Rumah Tangga,Lampu Meja,13.0,168000.0,2184000.0
+2026-02-01,Makanan,Cokelat Batangan,10.0,43000.0,430000.0
+2026-02-01,Pakaian,Celana Jeans,12.0,366000.0,4392000.0
+2026-02-03,Pakaian,Celana Jeans,7.0,341000.0,2387000.0
+2026-02-04,Rumah Tangga,Set Panci,20.0,499000.0,9980000.0
+2026-02-05,Elektronik,Laptop,8.0,8522000.0,68176000.0
+2026-02-06,Rumah Tangga,Lampu Meja,14.0,181000.0,2534000.0
+2026-02-06,Elektronik,Headphone,18.0,452000.0,8136000.0
+2026-02-09,Pakaian,Kemeja,10.0,231000.0,2310000.0
+2026-02-11,Elektronik,Smartphone,20.0,3092000.0,61840000.0
+2026-02-13,Rumah Tangga,Blender,9.0,533000.0,4797000.0
+2026-02-14,Rumah Tangga,Set Panci,13.0,488000.0,6344000.0
+2026-02-15,Elektronik,Laptop,11.0,8677000.0,95447000.0
+2026-02-16,Rumah Tangga,Set Panci,12.0,463000.0,5556000.0
+2026-02-18,Elektronik,Laptop,,8314000.0,
+2026-02-20,Elektronik,Headphone,14.0,433000.0,6062000.0
+2026-02-20,Pakaian,Celana Jeans,3.0,333000.0,999000.0
+2026-02-21,Makanan,Madu Murni,16.0,95000.0,1520000.0
+2026-02-21,Rumah Tangga,Lampu Meja,6.0,170000.0,1020000.0
+2026-02-22,Elektronik,Laptop,17.0,8327000.0,141559000.0
+2026-02-23,Pakaian,Celana Jeans,19.0,358000.0,6802000.0
+2026-02-23,Makanan,Cokelat Batangan,5.0,45000.0,225000.0
+2026-02-23,Elektronik,Headphone,11.0,472000.0,5192000.0
+2026-02-24,Elektronik,Laptop,19.0,8916000.0,169404000.0
+2026-02-24,Rumah Tangga,Blender,4.0,574000.0,2296000.0
+2026-02-25,Elektronik,Headphone,6.0,445000.0,2670000.0
+2026-02-25,Makanan,Cokelat Batangan,16.0,45000.0,720000.0
+2026-02-27,Elektronik,Headphone,16.0,441000.0,7056000.0
+2026-03-01,Makanan,Kopi Bubuk 1 kg,7.0,116000.0,812000.0
+2026-03-01,Elektronik,Laptop,12.0,8298000.0,99576000.0
+2026-03-02,Elektronik,Laptop,19.0,8604000.0,163476000.0
+2026-03-02,Makanan,Kopi Bubuk 1 kg,20.0,122000.0,2440000.0
+2026-03-02,Elektronik,Laptop,13.0,8804000.0,114452000.0
+2026-03-03,Pakaian,Celana Jeans,6.0,351000.0,2106000.0
+2026-03-05,Rumah Tangga,Blender,2.0,534000.0,1068000.0
+2026-03-05,Elektronik,Laptop,8.0,8696000.0,69568000.0
+2026-03-06,Elektronik,Smartphone,4.0,3319000.0,13276000.0
+2026-03-07,Makanan,Cokelat Batangan,7.0,46000.0,322000.0
+2026-03-07,Makanan,Kopi Bubuk 1 kg,7.0,123000.0,861000.0
+2026-03-07,Elektronik,Headphone,13.0,450000.0,5850000.0
+2026-03-07,Pakaian,Celana Jeans,19.0,353000.0,6707000.0
+2026-03-09,Rumah Tangga,Blender,5.0,529000.0,2645000.0
+2026-03-13,Rumah Tangga,Blender,19.0,560000.0,10640000.0
+2026-03-14,Pakaian,Celana Jeans,12.0,367000.0,4404000.0
+2026-03-15,Pakaian,Sepatu Sneakers,18.0,643000.0,11574000.0
+2026-03-15,Pakaian,Celana Jeans,4.0,352000.0,1408000.0
+2026-03-15,Elektronik,Headphone,18.0,467000.0,8406000.0
+2026-03-16,Rumah Tangga,Lampu Meja,4.0,183000.0,732000.0
+2026-03-19,Makanan,Cokelat Batangan,4.0,47000.0,188000.0
+2026-03-21,Pakaian,Celana Jeans,1.0,359000.0,359000.0
+2026-03-22,Elektronik,Headphone,14.0,467000.0,6538000.0
+2026-03-24,Makanan,Cokelat Batangan,15.0,47000.0,705000.0
+2026-03-24,Makanan,Kopi Bubuk 1 kg,17.0,120000.0,2040000.0
+2026-03-25,Rumah Tangga,Set Panci,12.0,503000.0,6036000.0
+2026-03-25,Rumah Tangga,Set Panci,16.0,460000.0,7360000.0
+2026-03-26,Pakaian,,8.0,630000.0,5040000.0
+2026-03-26,Elektronik,Headphone,8.0,432000.0,3456000.0
+2026-03-27,Pakaian,Celana Jeans,1.0,335000.0,335000.0
+2026-03-27,Pakaian,Kemeja,19.0,218000.0,4142000.0
+2026-03-28,Makanan,Kopi Bubuk 1 kg,9.0,118000.0,1062000.0
+2026-03-28,Makanan,Cokelat Batangan,2.0,46000.0,92000.0
+2026-03-28,Elektronik,Laptop,10.0,8596000.0,85960000.0
+2026-03-28,Makanan,Kopi Bubuk 1 kg,15.0,124000.0,1860000.0
+2026-04-01,Elektronik,Laptop,14.0,8324000.0,116536000.0
+2026-04-06,Makanan,Kopi Bubuk 1 kg,7.0,125000.0,875000.0
+2026-04-06,Pakaian,Kemeja,3.0,217000.0,651000.0
+2026-04-07,Makanan,Madu Murni,18.0,92000.0,1656000.0
+2026-04-08,Pakaian,Celana Jeans,12.0,339000.0,4068000.0
+2026-04-09,Rumah Tangga,Lampu Meja,15.0,170000.0,2550000.0
+2026-04-10,Elektronik,Laptop,2.0,8790000.0,17580000.0
+2026-04-11,Pakaian,Celana Jeans,17.0,350000.0,5950000.0
+2026-04-11,Makanan,Kopi Bubuk 1 kg,4.0,123000.0,492000.0
+2026-04-11,Makanan,Madu Murni,15.0,94000.0,1410000.0
+2026-04-11,Pakaian,Sepatu Sneakers,1.0,621000.0,621000.0
+2026-04-11,Makanan,Madu Murni,12.0,99000.0,1188000.0
+2026-04-11,Elektronik,Smartphone,15.0,3332000.0,49980000.0
+2026-04-14,Elektronik,Headphone,10.0,437000.0,4370000.0
+2026-04-15,Pakaian,Sepatu Sneakers,2.0,678000.0,1356000.0
+2026-04-16,Rumah Tangga,Set Panci,2.0,504000.0,1008000.0
+2026-04-16,Rumah Tangga,Blender,8.0,555000.0,4440000.0
+2026-04-17,Elektronik,Smartphone,16.0,3088000.0,49408000.0
+2026-04-19,Pakaian,Celana Jeans,14.0,337000.0,4718000.0
+2026-04-20,Rumah Tangga,Blender,19.0,577000.0,10963000.0
+2026-04-26,Elektronik,Laptop,8.0,8418000.0,67344000.0
+2026-04-27,Rumah Tangga,Set Panci,9.0,472000.0,4248000.0
+2026-04-27,Elektronik,Smartphone,15.0,3109000.0,46635000.0
+2026-04-28,Pakaian,Celana Jeans,8.0,343000.0,2744000.0
+2026-04-28,Rumah Tangga,Blender,12.0,,
+2026-04-29,Pakaian,Kemeja,9.0,224000.0,2016000.0
+2026-04-30,Pakaian,Celana Jeans,3.0,342000.0,1026000.0
+2026-05-01,Rumah Tangga,Lampu Meja,12.0,174000.0,2088000.0
+2026-05-05,Makanan,Kopi Bubuk 1 kg,15.0,118000.0,1770000.0
+2026-05-07,Pakaian,Kemeja,12.0,221000.0,2652000.0
+2026-05-07,Pakaian,Sepatu Sneakers,1.0,636000.0,636000.0
+2026-05-08,Rumah Tangga,Lampu Meja,4.0,178000.0,712000.0
+2026-05-08,Makanan,Cokelat Batangan,5.0,44000.0,220000.0
+2026-05-11,Makanan,Kopi Bubuk 1 kg,5.0,123000.0,615000.0
+2026-05-12,Pakaian,Kemeja,18.0,227000.0,4086000.0
+2026-05-13,Makanan,Madu Murni,4.0,93000.0,372000.0
+2026-05-14,Rumah Tangga,Blender,8.0,561000.0,4488000.0
+2026-05-14,Pakaian,Celana Jeans,12.0,347000.0,4164000.0
+2026-05-15,Pakaian,Celana Jeans,18.0,343000.0,6174000.0
+2026-05-16,Makanan,Cokelat Batangan,8.0,45000.0,360000.0
+2026-05-17,Pakaian,Sepatu Sneakers,4.0,667000.0,2668000.0
+2026-05-19,Makanan,Cokelat Batangan,17.0,43000.0,731000.0
+2026-05-19,Elektronik,Headphone,13.0,455000.0,5915000.0
+2026-05-20,Makanan,Kopi Bubuk 1 kg,9.0,121000.0,1089000.0
+2026-05-21,Pakaian,Sepatu Sneakers,7.0,625000.0,4375000.0
+2026-05-22,Elektronik,Laptop,15.0,8581000.0,128715000.0
+2026-05-22,Makanan,Cokelat Batangan,11.0,44000.0,484000.0
+2026-05-23,Elektronik,Laptop,9.0,8494000.0,76446000.0
+2026-05-23,Makanan,Kopi Bubuk 1 kg,2.0,119000.0,238000.0
+2026-05-23,Makanan,Kopi Bubuk 1 kg,9.0,123000.0,1107000.0
+2026-05-24,Makanan,Madu Murni,9.0,99000.0,891000.0
+2026-05-27,Elektronik,Headphone,14.0,429000.0,6006000.0
+2026-05-27,Elektronik,Laptop,13.0,8705000.0,113165000.0
+2026-05-27,Rumah Tangga,Blender,11.0,535000.0,5885000.0
+2026-06-01,Rumah Tangga,Set Panci,19.0,474000.0,9006000.0
+2026-06-03,Rumah Tangga,Lampu Meja,10.0,183000.0,1830000.0
+2026-06-04,Pakaian,Sepatu Sneakers,8.0,668000.0,5344000.0
+2026-06-04,Elektronik,Laptop,13.0,8472000.0,110136000.0
+2026-06-04,Pakaian,Kemeja,14.0,222000.0,3108000.0
+,Makanan,Kopi Bubuk 1 kg,9.0,123000.0,1107000.0
+2026-06-06,Elektronik,Smartphone,9.0,3259000.0,29331000.0
+2026-06-07,Elektronik,Headphone,17.0,453000.0,7701000.0
+2026-06-08,Makanan,Cokelat Batangan,7.0,45000.0,315000.0
+2026-06-10,Makanan,Kopi Bubuk 1 kg,8.0,125000.0,1000000.0
+2026-06-11,Pakaian,Sepatu Sneakers,17.0,671000.0,11407000.0
+2026-06-13,Pakaian,Kemeja,13.0,224000.0,2912000.0
+2026-06-15,Pakaian,Sepatu Sneakers,14.0,657000.0,9198000.0
+2026-06-16,Elektronik,Laptop,18.0,8381000.0,150858000.0
+2026-06-17,Pakaian,Celana Jeans,16.0,338000.0,5408000.0
+2026-06-17,Makanan,Cokelat Batangan,2.0,45000.0,90000.0
+2026-06-17,Rumah Tangga,Lampu Meja,6.0,181000.0,1086000.0
+2026-06-17,Makanan,Madu Murni,5.0,95000.0,475000.0
+2026-06-18,Makanan,Madu Murni,7.0,90000.0,630000.0
+2026-06-19,Pakaian,Sepatu Sneakers,1.0,669000.0,669000.0
+2026-06-20,Rumah Tangga,Set Panci,19.0,500000.0,9500000.0
+2026-06-21,Makanan,Madu Murni,19.0,100000.0,1900000.0
+2026-06-21,Rumah Tangga,Set Panci,10.0,502000.0,5020000.0
+2026-06-23,Makanan,Kopi Bubuk 1 kg,4.0,125000.0,500000.0
+2026-06-24,Elektronik,Headphone,18.0,463000.0,8334000.0
+2026-06-24,Elektronik,Laptop,10.0,8787000.0,87870000.0
+2026-06-24,Makanan,Madu Murni,18.0,98000.0,1764000.0
+2026-06-27,Rumah Tangga,Lampu Meja,15.0,183000.0,2745000.0
+2026-06-28,Makanan,Cokelat Batangan,18.0,44000.0,792000.0
+2026-06-28,Pakaian,Sepatu Sneakers,2.0,680000.0,1360000.0
+2026-01-11,Rumah Tangga,Set Panci,7.0,484000.0,3388000.0
+2026-02-06,Elektronik,Headphone,18.0,452000.0,8136000.0
+2026-03-07,Makanan,Cokelat Batangan,7.0,46000.0,322000.0
+2026-04-08,Pakaian,Celana Jeans,12.0,339000.0,4068000.0
+2026-06-11,Pakaian,Sepatu Sneakers,17.0,671000.0,11407000.0
